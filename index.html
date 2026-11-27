@@ -84,6 +84,24 @@
     .logo .l3 { stroke: #fff; }
   }
 
+  .demo {
+    margin: 0 0 56px;
+    padding: 28px 32px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    font-size: 1.3rem;
+    line-height: 1.7;
+  }
+  .demo .done { color: var(--muted); }
+  .demo .now { color: var(--amber); font-weight: 600; }
+
+  section { padding: 40px 0; border-top: 1px solid var(--line); }
+  h2 { font-size: .95rem; margin: 0 0 24px; color: var(--muted); font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 28px; }
+  h3 { font-size: 1.05rem; margin: 0 0 6px; }
+  .grid p, .plain p { margin: 0; color: var(--muted); }
+  code { background: var(--panel); border: 1px solid var(--line); border-radius: 5px; padding: 1px 6px; font-size: .92em; color: var(--amber); }
   footer { padding: 32px 0 56px; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; display: flex; justify-content: space-between; }
   footer a { color: var(--muted); }
 
@@ -113,6 +131,25 @@
       <path class="line l3" d="M40,59 H58"/>
     </svg>
   </div>
+
+  <p class="demo"><span class="done">Thanks for joining us today. We have a lot to cover, so</span> <span class="now">let's start with the headline numbers</span> and work backwards from there.</p>
+
+  <section>
+    <h2>What it does</h2>
+    <div class="grid">
+      <div><h3>Follows your speech</h3><p>Matches what you say to the script and scrolls with you, including after long skips ahead.</p></div>
+      <div><h3>Floats over other apps</h3><p>Keep the script on screen while you record in your camera app.</p></div>
+      <div><h3>Voice commands</h3><p>Say <code>start</code>, <code>resume</code> or <code>start over</code> to control it without touching the screen.</p></div>
+      <div><h3>Takes and scenes</h3><p>Organize takes by scene, start each from its beginning, and share the take log as Markdown.</p></div>
+      <div><h3>Countdown, progress, pace</h3><p>See how far you are, how fast you are reading, and mark takes as you go.</p></div>
+      <div><h3>Your scripts</h3><p>Import Markdown or Word documents, or write in the built-in editor. Bracketed cues are shown but never matched.</p></div>
+    </div>
+  </section>
+
+  <section class="plain">
+    <h2>Requirements</h2>
+    <p>Android, with microphone access. Speech recognition uses Google's recognizer. The floating prompter needs permission to display over other apps.</p>
+  </section>
 
   <footer><span>Impromptu</span><a href="mailto:support@datatra.sh">support@datatra.sh</a></footer>
 </div>
